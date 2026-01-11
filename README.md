@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hey there, I'm Prakhar: <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 26px> </h1>
 
-<!--
-**PrakharMishra1606/prakharmishra1606** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Life is about knowing things ? I wanna know as much as I can.
+- 😄 Robotics and AI
+- 🌱 Where am I ? Master's in Robotic Systems Development @ Carnegie Mellon University
+- 💬 Talk to me about Motion Planning, Controls, Autonomous Navigation, and also life :)  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+</p>
+<h3 align='left'> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="40px"> </h3>
+<p align = 'left'>
+<a href = 'https://www.linkedin.com/in/prakharmishra1606'> <img width = '26px' align= 'left' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a>
+</p>
+<br>
+</div>
+
+<h3 align='left'> Skills and Languages <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 26px> </h3>
+<p align = 'left'>
+<img width ='26px' align='left' src ='https://raw.githubusercontent.com/jmnote/z-icons/master/svg/c.svg' />
+<img width ='26px' align='left' src ='https://raw.githubusercontent.com/jmnote/z-icons/master/svg/cpp.svg' />
+
+<img width ='26px' align='left' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/python.svg'>
+<img width ='26px' align='left' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg' />
+<img width ='26px' align='left' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linux.svg'>
+<img width ='26px' align='left' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/git.svg'>
+<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" /> 
